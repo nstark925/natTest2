@@ -1,0 +1,48 @@
+body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #d8b8b8;
+    }
+
+h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    hr {
+      border: none;
+      height: 4px;
+      background: linear-gradient(to right, orange, purple);
+    }
+     
+
+
+header, nav, main, footer {
+        padding: 10px;
+        margin: 10px;
+        background-color: gray;
+        border: 2px solid #a00d0d;
+        
+        }
+
+        /* Logo styles */
+
+.natStyles img, href {
+    height: 50px;
+    width: 50px;
+    border: 3px solid #a00d0d;
+  }
+
+ 
+  nav a:hover {
+    transform: scale(1.2); 
+    color: orange;
+    font-style: italic;      /* makes text italic on hover */
+    
+   
+  }
+  
+
+
+    
